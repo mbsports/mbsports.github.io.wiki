@@ -1,6 +1,6 @@
 Welcome to the mbsports.github.io wiki!
 
-* Site Configuration
+* [[Site Configuration]]
 * [[Pages]]
 * Collections
   * Downloads
@@ -10,3 +10,4 @@ Welcome to the mbsports.github.io wiki!
   * Timeline
 * Data
   * Features CSV
+* Site Images
